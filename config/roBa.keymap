@@ -131,19 +131,19 @@
 
         NUM {
             bindings = <
-&kp NUMBER_1      &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp N5                                      &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0
-&trans            &trans        &trans        &trans        &trans   &trans              &kp HOME       &trans        &kp JP_PLUS      &kp JP_ASTERISK  &kp JP_AT   &kp MINUS
-&trans            &trans        &trans        &trans        &trans   &kp LEFT_SHIFT      &kp END        &trans        &trans        &kp COMMA     &kp PERIOD    &kp SLASH
-&kp LEFT_CONTROL  &kp LEFT_WIN  &kp LEFT_ALT  &trans        &kp TAB  &kp SPACE           &kp BACKSPACE  &kp ENTER                                               &mt RIGHT_SHIFT JP_EQUAL
+&kp NUMBER_1      &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp N5                                      &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8     &kp NUMBER_9  &kp NUMBER_0
+&trans            &trans        &trans        &trans        &trans   &trans              &kp HOME       &trans        &kp JP_PLUS   &kp JP_ASTERISK  &kp JP_AT     &kp MINUS
+&trans            &trans        &trans        &trans        &trans   &kp LEFT_SHIFT      &kp END        &trans        &trans        &kp COMMA        &kp PERIOD    &kp SLASH
+&kp LEFT_CONTROL  &kp LEFT_WIN  &kp LEFT_ALT  &trans        &kp TAB  &kp SPACE           &kp BACKSPACE  &kp ENTER                                                  &mt RIGHT_SHIFT JP_EQUAL
             >;
         };
 
         MARK {
             bindings = <
-&kp EXCLAMATION  &kp JP_DQUOTE  &kp HASH          &kp LC(DOLLAR)     &kp PERCENT                                     &kp JP_AMPERSAND  &kp JP_QUOTE   &kp JP_LPAREN  &kp JP_RPAREN  &kp JP_PIPE
-&trans           &trans         &kp JP_LBRACKET  &kp JP_RBRACKET  &trans       &trans              &kp PAGE_UP    &trans         &kp JP_PLUS  &kp JP_ASTERISK          &kp JP_AT            &kp JP_CARET
-&kp INT_HENKAN   &kp INT_MUHENKAN   &trans            &trans             &trans       &kp LEFT_SHIFT      &kp PAGE_DOWN  &trans         &trans    &kp SEMICOLON         &kp JP_COLON              &kp JP_YEN
-&kp LCTRL        &kp LEFT_WIN       &kp LEFT_ALT      &trans             &kp TAB      &kp SPACE           &kp BACKSPACE  &kp ENTER                                                             &mt RIGHT_SHIFT JP_UNDERSCORE
+&kp EXCLAMATION  &kp JP_DQUOTE     &kp HASH         &kp DOLLAR       &kp PERCENT                                     &kp JP_AMPERSAND  &kp JP_QUOTE  &kp JP_LPAREN    &kp JP_RPAREN  &kp JP_PIPE
+&trans           &trans            &kp JP_LBRACKET  &kp JP_RBRACKET  &trans       &trans              &kp PAGE_UP    &trans            &kp JP_PLUS   &kp JP_ASTERISK  &kp JP_AT      &kp JP_CARET
+&kp INT_HENKAN   &kp INT_MUHENKAN  &trans           &trans           &trans       &kp LEFT_SHIFT      &kp PAGE_DOWN  &trans            &trans        &kp SEMICOLON    &kp JP_COLON   &kp JP_YEN
+&kp LCTRL        &kp LEFT_WIN      &kp LEFT_ALT     &trans           &kp TAB      &kp SPACE           &kp BACKSPACE  &kp ENTER                                                       &mt RIGHT_SHIFT JP_UNDERSCORE
             >;
 
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;

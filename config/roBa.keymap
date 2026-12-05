@@ -3,6 +3,34 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
 
+// ========================================
+// Japanese JIS Layout Definitions
+// ========================================
+
+#define JP_DQUOTE       AT
+#define JP_AMPERSAND    CARET
+#define JP_QUOTE        AMPERSAND
+#define JP_EQUAL        UNDER
+#define JP_CARET        EQUAL
+#define JP_YEN          0x89
+#define JP_PLUS         COLON
+#define JP_TILDE        PLUS
+#define JP_PIPE         LS(0x89)
+#define JP_AT           LEFT_BRACKET
+#define JP_COLON        SINGLE_QUOTE
+#define JP_ASTERISK     DOUBLE_QUOTES
+#define JP_BACKQUOTE    LEFT_BRACE
+#define JP_UNDERSCORE   LS(0x87)
+#define JP_LBRACKET     RIGHT_BRACKET
+#define JP_RBRACKET     BACKSLASH
+#define JP_LPAREN       ASTERISK
+#define JP_RPAREN       LEFT_PARENTHESIS
+#define JP_LBRACE       RIGHT_BRACE
+#define JP_RBRACE       PIPE
+#define JP_KANA         LANGUAGE_1
+#define JP_EISU         LANGUAGE_2
+#define JP_HANZEN       GRAVE
+
 &mt {
     flavor = "balanced";
     quick-tap-ms = <0>;
@@ -11,18 +39,6 @@
 &trackball {
     automouse-layer = <4>;
     scroll-layers = <5>;
-
-    // arrows {
-    //     layers = <3>;
-    //     bindings =
-    //         <&kp RIGHT_ARROW>,
-    //         <&kp LEFT_ARROW>,
-    //         <&kp UP_ARROW>,
-    //         <&kp DOWN_ARROW>;
-    //     tick = <10>;
-    //     wait-ms = <5>;
-    //     tap-ms = <5>;
-    // };
 };
 
 / {
@@ -116,18 +132,18 @@
         NUM {
             bindings = <
 &kp NUMBER_1      &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp N5                                      &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0
-&trans            &trans        &trans        &trans        &trans   &trans              &kp HOME       &trans        &kp PLUS      &kp ASTERISK  &kp AT_SIGN   &kp MINUS
+&trans            &trans        &trans        &trans        &trans   &trans              &kp HOME       &trans        &kp JP_PLUS      &kp JP_ASTERISK  &kp JP_AT   &kp MINUS
 &trans            &trans        &trans        &trans        &trans   &kp LEFT_SHIFT      &kp END        &trans        &trans        &kp COMMA     &kp PERIOD    &kp SLASH
-&kp LEFT_CONTROL  &kp LEFT_WIN  &kp LEFT_ALT  &trans        &kp TAB  &kp SPACE           &kp BACKSPACE  &kp ENTER                                               &mt RIGHT_SHIFT EQUAL
+&kp LEFT_CONTROL  &kp LEFT_WIN  &kp LEFT_ALT  &trans        &kp TAB  &kp SPACE           &kp BACKSPACE  &kp ENTER                                               &mt RIGHT_SHIFT JP_EQUAL
             >;
         };
 
         MARK {
             bindings = <
-&kp EXCLAMATION  &kp DOUBLE_QUOTES  &kp HASH          &kp LC(DOLLAR)     &kp PERCENT                                     &kp AMPERSAND  &kp SQT   &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp PIPE
-&trans           &trans             &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans       &trans              &kp PAGE_UP    &trans         &kp PLUS  &kp ASTERISK          &kp AT_SIGN            &kp CARET
-&kp INT_HENKAN   &kp INT_MUHENKAN   &trans            &trans             &trans       &kp LEFT_SHIFT      &kp PAGE_DOWN  &trans         &trans    &kp SEMICOLON         &kp COLON              &kp INT_YEN
-&kp LCTRL        &kp LEFT_WIN       &kp LEFT_ALT      &trans             &kp TAB      &kp SPACE           &kp BACKSPACE  &kp ENTER                                                             &mt RIGHT_SHIFT UNDER
+&kp EXCLAMATION  &kp JP_DQUOTE  &kp HASH          &kp LC(DOLLAR)     &kp PERCENT                                     &kp JP_AMPERSAND  &kp JP_QUOTE   &kp JP_LPAREN  &kp JP_RPAREN  &kp JP_PIPE
+&trans           &trans         &kp JP_LBRACKET  &kp JP_RBRACKET  &trans       &trans              &kp PAGE_UP    &trans         &kp JP_PLUS  &kp JP_ASTERISK          &kp JP_AT            &kp JP_CARET
+&kp INT_HENKAN   &kp INT_MUHENKAN   &trans            &trans             &trans       &kp LEFT_SHIFT      &kp PAGE_DOWN  &trans         &trans    &kp SEMICOLON         &kp JP_COLON              &kp JP_YEN
+&kp LCTRL        &kp LEFT_WIN       &kp LEFT_ALT      &trans             &kp TAB      &kp SPACE           &kp BACKSPACE  &kp ENTER                                                             &mt RIGHT_SHIFT JP_UNDERSCORE
             >;
 
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;
